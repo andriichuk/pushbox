@@ -6,7 +6,7 @@
     "test": "node --test tests/Browser/*.test.cjs"
   },
   "devDependencies": {
-    "@playwright/test": "^1.65.2",
+    "@playwright/test": "^1.66.0",
     "tailwindcss": "^4.3.5",
     "@tailwindcss/node": "^4.3.5",
     "@tailwindcss/oxide": "^4.3.5"
